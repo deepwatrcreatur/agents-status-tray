@@ -28,11 +28,14 @@
           pkgs.glib
           pkgs.gtk3
           pkgs.libayatana-appindicator
+          pkgs.xorg.libX11
+          pkgs.gobject-introspection
         ];
         libraryPath = pkgs.lib.makeLibraryPath [
           pkgs.glib
           pkgs.gtk3
           pkgs.libayatana-appindicator
+          pkgs.xorg.libX11
         ];
         package = pkgs.writeShellApplication {
           name = "agents-status-tray";
@@ -71,6 +74,7 @@
             pkgs.glib
             pkgs.gtk3
             pkgs.libayatana-appindicator
+            pkgs.xorg.libX11
           ];
           shellHook = ''
             export GI_TYPELIB_PATH="${girPath}''${GI_TYPELIB_PATH:+:$GI_TYPELIB_PATH}"
