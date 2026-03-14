@@ -1,0 +1,16 @@
+{
+  "refresh_interval_seconds": 90,
+  "claude_cache_ttl_seconds": 60,
+  "agents": [
+    {
+      "id": "claude",
+      "name": "Claude Code",
+      "command": "claude"
+    },
+    {
+      "id": "codex",
+      "name": "Codex CLI",
+      "command": "codex"
+    }
+  ]
+}
